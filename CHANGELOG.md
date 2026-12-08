@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.31](https://github.com/thislooksfun/townsquare/compare/v3.5.30...v3.5.31) (2026-12-08)
+
+
+### Bug Fixes
+
+* update robots.txt ([66d62c2](https://github.com/thislooksfun/townsquare/commit/66d62c2d86f31dd7e2959639bf4555f26ea57325))
+
 ## [3.5.30](https://github.com/thislooksfun/townsquare/compare/v3.5.29...v3.5.30) (2026-12-04)
 
 
